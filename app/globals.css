@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  background: #10100e;
+  color: #f4ead8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  scroll-behavior: smooth;
+  background: #10100e;
+}
+
+body {
+  min-height: 100%;
+  margin: 0;
+  background:
+    linear-gradient(rgba(244, 234, 216, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(244, 234, 216, 0.04) 1px, transparent 1px),
+    #10100e;
+  background-size: 32px 32px;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+::selection {
+  background: #d7ff3f;
+  color: #12110f;
+}
